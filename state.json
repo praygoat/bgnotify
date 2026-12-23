@@ -1,7 +1,7 @@
 {
   "bot_stats": {
     "first_check_at": "2026-05-20T18:50:44.075159+00:00",
-    "last_check_at": "2026-12-23T00:22:47.131704+00:00",
+    "last_check_at": "2026-12-23T00:34:49.972242+00:00",
     "total_checks": 29041,
     "total_restocks": 6
   },
@@ -71,8 +71,8 @@
   ],
   "error_report": {
     "active": true,
-    "fingerprint": "00b696bf6f2891ea31e82a30667ce1342d34b3ec",
-    "last_sent_at": "2026-12-23T00:32:35.435658+00:00"
+    "fingerprint": "12f9479ce7ceda21f3eec7697d7a7b092c6b106c",
+    "last_sent_at": "2026-12-23T00:44:35.511736+00:00"
   },
   "forum": {
     "last_check_at": "2026-12-23T00:01:24.774346+00:00",
@@ -710,7 +710,7 @@
     "Crocs Lightning McQueen": {
       "currency": "",
       "in_stock": false,
-      "last_check_at": "2026-12-23T00:32:34.945045+00:00",
+      "last_check_at": "2026-12-23T00:44:34.469328+00:00",
       "price": "",
       "source": ""
     }
